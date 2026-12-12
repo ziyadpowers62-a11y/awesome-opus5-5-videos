@@ -1,60 +1,70 @@
 # Projet : footballeurs en larmes, TikTok 9:16
 
-Statut : préparation. Aucune production lancée, rien de payant utilisé.
+Statut : sélection prête, **en attente de validation avant la production**. Rien de payant n'a été utilisé.
 
-## 1. Vidéo de référence
-- Lien : https://vt.tiktok.com/ZSG6fe424/
-- Résultat : inaccessible depuis cette session (yt-dlp et Chromium ont été refusés par le proxy réseau, `tiktok.com` n'est pas autorisé).
-- Il manque le fichier MP4 original.
-- Dès réception : `scripts/analyse_reference.sh reference.mp4` extrait les coupes, la durée de chaque plan, une planche contact (zooms, étalonnage), la luminosité et la saturation par seconde, le BPM et les temps forts.
+## 1. Analyse de la vidéo de référence (téléchargée et analysée)
+- Source : TikTok @sport_actu_foot8, « Abonne toi si t'aime ces moments de bonheur », 356 600 vues, 27 800 likes.
+- Musique : son original « suara asli – fredd », tempo lent d'environ **78 BPM**, avec un coup fort toutes les **1,53 s**.
+- Durée : **75 s**. Fichier en 720×1282 à 30 i/s.
+- **Mise en page** : images télé (Canal+) au format horizontal 16:9, posées **au centre d'un fond noir**, en pleine largeur, sans recadrage vertical. Une **question fixe en haut** pendant toute la vidéo : « Si tu pouvais décrire en un mot ces moments tu dirais quoi ? ❤️💙🥹 ».
+- **Rythme** : plans longs de 3 à 9 s, presque tous coupés sur un coup de la musique. Une seule **rafale de coupes rapides**, environ 0,4 s par plan, de 66 à 69 s, juste avant le final.
+- **Transitions** : coupes franches, 2 brefs passages au noir (vers 42 et 44 s), fondu au noir final.
+- **Effets** : très peu. Pas d'étalonnage marqué (couleurs télé d'origine), quelques gros plans recadrés en léger zoom, un texte animé façon machine à écrire (« PARIS SAINT GERMAIN FOOTBALL CLUB ») sur un plan.
+- **Récit** : souffrance et doute → action → libération → trophée. On passe du calme à l'émotion.
 
-## 2. Séquences authentiques retenues (vrais moments, ni figurants ni IA)
+## 2. Extraits authentiques récupérés (vrais moments, ni figurants ni IA)
+Les fichiers restent dans le dossier de travail temporaire. Ils ne sont pas publiés sur GitHub, à cause des droits.
 
-| # | Joueur | Moment | Plan clé | Où trouver la source |
-|---|--------|--------|----------|----------------------|
-| 1 | Neymar | Croatie–Brésil, quart de finale Coupe du monde 2022 (9 déc. 2022), éliminé aux tirs au but | Effondré sur la pelouse, consolé par le fils de Perišić | Diffuseurs (FIFA+, beIN, TF1) ; clip de David Ornstein (The Athletic) sur X |
-| 2 | Kylian Mbappé | Finale Coupe du monde 2022 contre l'Argentine (18 déc. 2022), assis seul après les tirs au but | Regard vide, Macron qui le console | Diffuseur TF1/beIN ; nombreuses reprises sur X |
-| 3 | Cristiano Ronaldo | Portugal–Slovénie, Euro 2024 (1er juil. 2024), penalty arrêté par Oblak | Gros plan sur les larmes pendant la pause des prolongations | Diffuseurs UEFA (M6/beIN) ; clips FOX Soccer et ESPN FC sur X |
-| 4 | Cristiano Ronaldo | Finale de la King's Cup, Al Nassr–Al Hilal (31 mai 2024), défaite aux tirs au but | Allongé au sol, inconsolable | SSC (diffuseur saoudien) ; compte X d'Al Nassr |
-| 5 | Lionel Messi | Finale de la Copa América 2024 (14 juil. 2024), sorti blessé | Visage dans les mains sur le banc | Clips FOX Soccer sur X |
-| 6 | Cristiano Ronaldo | Finale de l'Euro 2016 contre la France, sorti blessé | Larmes et papillon sur le visage | Archives UEFA |
-| 7 | Mbappé ou un autre joueur | Euro 2020, France–Suisse : penalty raté (Mbappé) ; Messi après la finale perdue de 2014 ; Salah blessé en finale de LDC 2018 | Solitude, tête baissée | Archives FIFA et UEFA |
+| Fichier | Moment | Source | Qualité | Points d'attention |
+|---------|--------|--------|---------|--------------------|
+| ronaldo_kc24_c | Ronaldo au sol en larmes, finale de King's Cup 2024 | **SSC (diffuseur officiel)**, post X @ssc_sports | **1920×1080**, 40 s | Le meilleur extrait, sans texte incrusté |
+| ronaldo_kc24_b | Même scène, autre angle | Post X @_FaridKhan | 1280×720, 7 s | — |
+| ronaldo_euro24_fox1 | Ronaldo en larmes après le penalty arrêté par Oblak, Euro 2024 | TikTok @foxsoccer | 576×1024, 33 s | Légende au milieu de l'image : je recadre au-dessus |
+| ronaldo_euro24_fox2 | Même moment, consolé par ses coéquipiers | TikTok @foxsoccer | 576×1024, 10 s | Légende à recadrer |
+| messi_copa24_latinus | Messi le visage dans les mains sur le banc, finale de la Copa América 2024 | TikTok @latinus_us (images FOX) | 576×1024, 14 s | Sous-titres à recadrer |
+| messi_copa24_elcomercio | Messi qui sort, puis en pleurs sur le banc | TikTok @elcomerciope (images América TV) | 576×1024, 63 s | Logo El Comercio en bas à recadrer |
+| messi_copa24_ptc | Même scène | TikTok @ptcrecargado | Format 16:9 dans un cadre 9:16 | Filigrane et texte : **écarté** |
+| neymar_wc22_a / _b | Neymar consolé par le fils de Perišić, 2022 | Posts X de David Ornstein et de Fabrizio Romano | 720p, filmé au téléphone depuis les tribunes | Plan large, peu de gros plan |
+| neymar_wc22_c | Neymar assis au sol, la tête dans les mains, 2022 | TikTok @xexeu_tv_ | Petit format | Environ 2,5 s utilisables |
 
-### Conditions de réutilisation (constat vérifié)
-- Aucune de ces images n'est sous licence libre. Elles appartiennent à la FIFA, à l'UEFA, à la CONMEBOL ou aux diffuseurs.
-- UEFA, archives vidéo : l'usage sur les réseaux sociaux et les plateformes de partage est interdit sans licence.
-- La FIFA et l'UEFA font retirer des contenus de fans grâce à la détection automatique (cas Twitter en 2018, cas Scotland en 2025).
-- Au Royaume-Uni, la justice a déjà jugé que des extraits de 8 secondes pouvaient constituer une « partie substantielle » d'une œuvre.
-- En pratique, les montages de fans sur TikTok sont tolérés de façon inégale : risque de son coupé, de vidéo mise en sourdine ou retirée, de blocage de la monétisation. Le risque et la responsabilité restent du côté de celui qui publie.
-- Cette session ne peut télécharger aucune de ces sources (YouTube, X, Instagram et TikTok sont bloqués par le réseau). Il faudra me fournir les extraits en MP4, idéalement la meilleure qualité disponible (1080p ou 4K).
+**Pas trouvé ou bloqué** :
+- Mbappé en larmes : aucune vidéo vérifiée. Je n'ai trouvé que la photo de Macron qui le console.
+- Neymar à la Coupe du monde 2026 contre la Norvège (vidéo Brut) : TikTok bloque l'adresse IP de cette session.
 
-## 3. Musique : 5 propositions (popularité actuelle NON vérifiée)
-Impossible de vérifier les tendances de décembre 2026 : TikTok, le Creative Center et Metricool sont bloqués, et aucun compte TikTok n'est connecté à Higgsfield. Ce sont des sons classiques des montages tristes de football, pas un classement.
+**Droits** : aucun de ces extraits n'est sous licence libre. Ce sont des images de diffuseurs (SSC, FOX, América TV) reprises par des comptes médias. C'est la même situation que la vidéo de référence, qui utilise des images Canal+. Risque possible sur TikTok : son coupé, vidéo mise en sourdine ou retirée.
 
-1. **Tom Odell – « Another Love »** : montée piano puis cri du refrain, idéale pour un drop émotionnel.
-2. **Katy Perry – « The One That Got Away » (version slowed)** : vue dans des montages tristes sur l'Argentine et Messi.
-3. **Dominic Fike – « Babydoll »** : vue dans des montages tristes sur Neymar.
-4. **Rap français triste, en tendance de fond (#raptriste, 45,9 M de vues)** : par exemple PNL, Damso ou Ninho, au choix selon l'extrait.
-5. **Chanson francophone (Dadju, Tayc)** : pour toucher le public africain francophone ; le titre précis reste à choisir.
+## 3. Musique
+La référence utilise un piano lent et triste à environ 78 BPM. Impossible de confirmer ce qui est tendance aujourd'hui. Voici 5 propositions adaptées, sans aucune prétention de tendance :
+1. Tom Odell – « Another Love » (environ 123 BPM, ressenti en demi-temps vers 62)
+2. Katy Perry – « The One That Got Away » (version ralentie)
+3. Dominic Fike – « Babydoll »
+4. Rap français triste (PNL, Damso ou Ninho)
+5. Dadju ou Tayc, pour le public africain francophone
 
-Remarque : le son des musiques commerciales est soumis aux droits. Le mieux est de choisir le son directement dans TikTok au moment de publier : la vidéo s'exporte sans musique, plus une version avec musique pour caler le montage.
+Je n'ai téléchargé aucune musique, à cause des droits. Deux options :
+- **a)** je monte sur une grille de 78 BPM, comme la référence, et tu ajoutes le son dans TikTok au moment de publier ;
+- **b)** tu m'envoies le fichier audio choisi et je cale chaque coupe sur ses temps forts.
 
-## 4. Plan de montage provisoire (à caler sur la référence)
-Durée cible : 20 à 30 s, 1080×1920, 30 ou 60 i/s, H.264 CRF 16 + AAC 320k, sans texte ni filigrane.
+## 4. Plan de montage proposé (≈ 60 s, même style que la référence)
+Rendu : 1080×1920, 30 i/s, H.264 CRF 16 en preset slow, AAC 320k.
+- Bande 16:9 de 1080×608 centrée sur fond noir.
+- Question fixe en haut.
+- Couleurs d'origine, très légèrement désaturées (−10 %), comme la référence.
+- Coupes sur chaque coup (1,53 s).
 
-| Temps musique | Contenu | Effet |
-|---------------|---------|-------|
-| Intro (0–4 s) | Mbappé seul, plan large qui se resserre | Ralenti à 50 %, zoom avant lent, désaturation |
-| Couplet (4–10 s) | Neymar au sol, puis Ronaldo au sol (King's Cup) | Coupes calées sur chaque temps, fondu bref |
-| Pré-drop (10–13 s) | Messi visage dans les mains | Ralenti, gros plan, léger flou des bords |
-| **Drop / refrain (13–20 s)** | Ronaldo en larmes (Euro 2024), le plan le plus fort | Coupe pile sur le drop, punch-in zoom, flash blanc 2 images |
-| Outro (20–25 s) | Retour sur Mbappé ou Neymar, tête baissée | Ralenti extrême, fondu au noir avec la fin de la musique |
+| Temps | Plan | Effet |
+|-------|------|-------|
+| 0 – 6 s | Ronaldo, King's Cup : plan large, il s'effondre (SSC 1080p) | Ralenti 75 % |
+| 6 – 12 s | Messi sort du terrain et va vers le banc | Vitesse normale |
+| 12 – 18 s | Gros plan sur Ronaldo à l'Euro 2024, la mâchoire serrée, en larmes | Léger zoom avant lent |
+| 18 – 24 s | Messi le visage dans les mains | Ralenti 80 % |
+| 24 – 29 s | Neymar assis au sol, la tête dans les mains | Ralenti 50 % |
+| 29 – 35 s | Le fils de Perišić court consoler Neymar | Vitesse normale |
+| 35 – 41 s | Ronaldo consolé au sol (gros plan SSC) | Ralenti 75 % |
+| 41 – 42 s | Passage au noir (comme la référence) | — |
+| 42 – 46 s | Ronaldo serré dans les bras de ses coéquipiers (Euro) | — |
+| 46 – 49 s | **Rafale de 8 coupes à 0,4 s** (larmes de Messi, Ronaldo, Neymar) | Coupe sur chaque temps |
+| 49 – 56 s | Messi en pleurs, visage découvert (le plan le plus fort) | Ralenti 60 % |
+| 56 – 60 s | Ronaldo, la tête baissée | Fondu au noir |
 
-Étalonnage par défaut : contraste élevé, saturation à −25 %, ombres froides et bleutées, grain léger, vignette. À ajuster quand la référence sera analysée.
-
-Recadrage 9:16 : crop centré sur le visage. L'option auto-zoom ×1.2 de Clipping-Ziyad suit celui qui parle, elle est donc peu utile ici ; je préfère un recadrage manuel avec les filtres `crop` et `zoompan` de FFmpeg.
-
-## 5. Ce qu'il me faut pour lancer la production
-1. Le **MP4 de la vidéo de référence**.
-2. Les **extraits vidéo** des moments ci-dessus (ou les tiens), en MP4.
-3. Le **choix de la musique** parmi les 5 propositions (fichier audio pour caler le montage, ou export sans son).
+**Texte** : la référence garde une question fixe en haut. Proposition : « Si tu pouvais décrire en un mot ces moments tu dirais quoi ? 💔🥹 ». À confirmer : avec ou sans ce texte.

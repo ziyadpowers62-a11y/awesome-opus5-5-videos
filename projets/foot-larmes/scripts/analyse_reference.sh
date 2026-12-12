@@ -5,8 +5,8 @@ set -euo pipefail
 IN="$1"; OUT="${2:-analyse}"; mkdir -p "$OUT/frames"
 ffprobe -v error -show_entries format=duration:stream=codec_type,width,height,r_frame_rate -of json "$IN" > "$OUT/infos.json"
 # 1) Détection des coupes (seuil 0.3) -> timecodes
-ffmpeg -hide_banner -i "$IN" -filter:v "select='gt(scene,0.3)',showinfo" -an -f null - 2>&1 \
-  | grep -o 'pts_time:[0-9.]*' | cut -d: -f2 > "$OUT/coupes.txt"
+ffmpeg -hide_banner -i "$IN" -an -vf "scale=180:-2,select='gt(scene\,0.12)',showinfo" -f null - 2>&1 \
+  | grep -o 'pts_time:[0-9.]*' | cut -d: -f2 > "$OUT/coupes.txt" || true
 # 2) Durée de chaque plan
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$IN")
 awk -v d="$DUR" 'BEGIN{p=0}{printf "%.2f -> %.2f : %.2fs\n",p,$1,$1-p; p=$1}END{printf "%.2f -> %.2f : %.2fs\n",p,d,d-p}' "$OUT/coupes.txt" > "$OUT/plans.txt"
