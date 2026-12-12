@@ -27,16 +27,20 @@ CROP = {
     "neuer_wc26": (0, 72, 768, 432),
     "ronaldo_wc26_fox": (0, 0, 1280, 720),
     "ronaldo_wc26_hch": (0, 0, 1280, 720),
+    "ronaldo_wc22_romain@fit": (0, 0, 576, 800, "fit"),  # Portugal-Maroc 2022 (légende source sous 830)
+    # « fit » : cadre vertical entier au centre de la bande, fond flouté sur les côtés (visage complet)
+    "messi_copa24_latinus@fit": (0, 0, 576, 700, "fit"),
 }
 
 # (durée en temps de musique, source, début source en s, vitesse, zoom début, zoom fin, focus x, focus y)
 B = 1  # 1 temps
 TIMELINE = [
-    (8, "ronaldo_kc24_c", 13.0, 0.80, 1.00, 1.12, .50, .55),   # s'effondre (SSC)
-    (4, "messi_copa24_elcomercio", 9.0, 1.00, 1.00, 1.05, .50, .50),  # Messi sort
+    (4, "ronaldo_wc22_romain@fit", 1.3, 0.80, 1.12, 1.00, .50, .30),        # HOOK : Ronaldo en larmes, Maroc 2022
+    (4, "ronaldo_wc22_romain@fit", 5.3, 0.80, 1.00, 1.08, .50, .30), # le tunnel, main sur les yeux
+    (4, "ronaldo_kc24_c", 13.0, 0.80, 1.00, 1.10, .50, .55),            # s'effondre (SSC)
     (4, "messi_wc26_trend", 0.0, 1.00, 1.12, 1.18, .62, .40),  # Messi, finale 2026
     (8, "ronaldo_euro24_fox1", 12.5, 0.75, 1.00, 1.08, .50, .50),  # Ronaldo en larmes
-    (4, "messi_copa24_latinus", 1.0, 0.80, 1.00, 1.06, .50, .50),  # visage dans les mains
+    (4, "messi_copa24_latinus@fit", 0.0, 0.80, 1.00, 1.05, .50, .40),  # Messi, visage entier
     (4, "haaland_wc26", 3.1, 0.95, 1.00, 1.06, .50, .45),      # Haaland
     (8, "neymar_wc22_c", 6.0, 0.40, 1.00, 1.10, .50, .50),     # Neymar au sol
     (4, "neymar_wc22_b", 4.0, 1.00, 1.00, 1.04, .50, .50),     # fils de Perišić
@@ -55,7 +59,7 @@ TIMELINE = [
     (.5, "messi_wc26_trend", 17.0, 1, 1.15, 1.15, .6, .4),
     (.5, "neuer_wc26", 7.8, 1, 1.0, 1.0, .5, .45),
     (.5, "ronaldo_euro24_fox1", 28.0, 1, 1.0, 1.0, .5, .5),
-    (8, "messi_copa24_latinus", 11.0, 0.45, 1.00, 1.10, .50, .45),  # Messi, visage découvert
+    (8, "messi_copa24_latinus@fit", 11.2, 0.40, 1.00, 1.08, .50, .40),  # Messi, visage découvert
     (8, "ronaldo_wc26_hch", 5.80, 0.728, 1.00, 1.08, .50, .45),  # Ronaldo seul, de dos
     (4, "messi_wc26_trend", 14.0, 0.80, 1.10, 1.18, .60, .40), # fin
 ]
@@ -74,19 +78,25 @@ for i, (beats, name, ss, speed, z0, z1, fx, fy) in enumerate(TIMELINE):
         run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=black:s={BW}x{BH}:r={FPS}",
              "-frames:v", str(nframes), "-c:v", "libx264", "-crf", "12", "-pix_fmt", "yuv420p", str(out)])
     else:
-        x, y, w, h = CROP[name]
+        x, y, w, h, *mode = CROP[name]
+        fit = mode == ["fit"]
         src_len = dur * speed + 0.3
         small = w < 1000                                   # source basse définition : un peu de netteté
         interp = speed <= 0.6
         f = [f"crop={w}:{h}:{x}:{y}", f"setpts=(PTS-STARTPTS)/{speed}"]
         f.append(f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if interp else f"fps={FPS}")
-        f.append(f"scale={BW*2}:{BH*2}:flags=lanczos,setsar=1")
+        if fit:
+            f.append(f"split[a][b];[a]scale={BW*2}:{BH*2}:force_original_aspect_ratio=increase,crop={BW*2}:{BH*2},"
+                     f"gblur=sigma=40,eq=brightness=-0.18[bg];[b]scale=-2:{BH*2}:flags=lanczos[fg];"
+                     f"[bg][fg]overlay=(W-w)/2:0,setsar=1")
+        else:
+            f.append(f"scale={BW*2}:{BH*2}:flags=lanczos,setsar=1")
         dz = (z1 - z0) / max(nframes - 1, 1)
         f.append(f"zoompan=z='{z0}+{dz}*on':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}':d=1:s={BW}x{BH}:fps={FPS}")
         if small:
             f.append("unsharp=5:5:0.6:5:5:0")
         f.append("eq=saturation=0.9:contrast=1.03")
-        run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-t", f"{src_len:.3f}", "-i", str(SRC / f"{name}.mp4"),
+        run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-t", f"{src_len:.3f}", "-i", str(SRC / f"{name.split('@')[0]}.mp4"),
              "-an", "-vf", ",".join(f), "-frames:v", str(nframes), "-r", str(FPS),
              "-c:v", "libx264", "-crf", "12", "-preset", "medium", "-pix_fmt", "yuv420p", str(out)])
     got = int(subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0",
