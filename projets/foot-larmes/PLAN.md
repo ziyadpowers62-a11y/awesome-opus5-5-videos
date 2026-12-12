@@ -68,3 +68,11 @@ Rendu : 1080×1920, 30 i/s, H.264 CRF 16 en preset slow, AAC 320k.
 | 56 – 60 s | Ronaldo, la tête baissée | Fondu au noir |
 
 **Texte** : la référence garde une question fixe en haut. Proposition : « Si tu pouvais décrire en un mot ces moments tu dirais quoi ? 💔🥹 ». À confirmer : avec ou sans ce texte.
+
+## 5. Production (faite le 12/12/2026)
+- Exports, non publiés sur GitHub : `export/foot_larmes_1080x1920.mp4` (avec piano) et `export/foot_larmes_1080x1920_SANS_MUSIQUE.mp4`.
+- 67,7 s, 1080×1920, 30 i/s, H.264 High CRF 16, AAC 320 kb/s 48 kHz, −12,6 LUFS.
+- Extraits ajoutés : Messi après la finale de Coupe du monde 2026 (sport tv), Ronaldo après l'élimination en 2026 (FOX Sports, HCH), Haaland (Norvège 2026), Neuer (Allemagne 2026).
+- Musique : pièce originale pour piano composée note par note (`scripts/musique_piano.py`), rendue avec FluidSynth et le piano FluidR3 (licence MIT). Pas d'IA générative audio. 78 BPM, comme la référence.
+- Coupes vérifiées sur la grille musicale à ±15 ms près. Passage au noir de 38,47 à 40,00 s, sur le silence de la musique.
+- Reproduire : `python3 scripts/musique_piano.py piano.mid`, FluidSynth, `scripts/texte_haut.py`, puis `scripts/montage.py`.
