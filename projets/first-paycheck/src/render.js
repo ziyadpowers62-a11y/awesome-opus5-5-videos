@@ -2,12 +2,12 @@
 'use strict';
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
-const { frame, setLines } = require('./scene.js');
-
 const args = process.argv.slice(2);
 const [audioDir, outDir] = args;
 const opt = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
-const TL = JSON.parse(fs.readFileSync(path.join(__dirname, 'timeline.json'), 'utf8'));
+const { frame, setLines } = require(path.resolve(opt('--scene') || path.join(__dirname, 'scene.js')));
+const TL = JSON.parse(fs.readFileSync(opt('--tl') || path.join(__dirname, 'timeline.json'), 'utf8'));
+const DUR = +(opt('--dur') || TL.duration);
 setLines(JSON.parse(fs.readFileSync(path.join(audioDir, 'lines.json'), 'utf8')), TL.fps);
 fs.mkdirSync(outDir, { recursive: true });
 
@@ -23,7 +23,7 @@ fs.mkdirSync(outDir, { recursive: true });
   if (stills) {
     for (const t of stills.split(',').map(Number)) await shoot(t, path.join(outDir, `still_${t.toFixed(2)}.jpg`));
   } else {
-    const total = Math.round(TL.duration * TL.fps);
+    const total = Math.round(DUR * TL.fps);
     const from = +(opt('--from') ?? 0), to = Math.min(+(opt('--to') ?? total), total);
     for (let f = from; f < to; f++) await shoot(f / TL.fps, path.join(outDir, `f${String(f).padStart(5, '0')}.jpg`));
   }

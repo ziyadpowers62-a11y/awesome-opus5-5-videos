@@ -536,4 +536,4 @@ function frame(t, TL) {
     `<text x="40" y="210" font-family="Inter" font-weight="700" font-size="24" fill="#fff" opacity="0.55">ANIMATIC · scratch voices · ${shotNum}</text>` +
     `</svg>`;
 }
-module.exports = { frame, setLines };
+module.exports = { frame, setLines, H: { W, H, clamp, lerp, smooth, key, uid, rand, esc, MOM, MARCUS, RUTH, mouthOf, person, phone, sneaker, chickenPack, detergent, bread, milk, cereal, eggs, hand, bill, storeBG, laneLight, counterFG, aisleBG, captions, defs, wrap, resetUID: () => { UID = 0; } } };
