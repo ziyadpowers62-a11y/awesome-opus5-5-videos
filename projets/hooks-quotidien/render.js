@@ -4,7 +4,7 @@ const { spawn } = require('child_process');
 const fs = require('fs'), path = require('path');
 (async () => {
   const [v, out, a, b, step] = process.argv.slice(2);
-  const data = Object.assign({}, JSON.parse(fs.readFileSync(path.join(__dirname, 'data.json'))), JSON.parse(fs.existsSync(path.join(__dirname, 'data2.json')) ? fs.readFileSync(path.join(__dirname, 'data2.json')) : '{}'), JSON.parse(fs.existsSync(path.join(__dirname, 'data3.json')) ? fs.readFileSync(path.join(__dirname, 'data3.json')) : '{}'), JSON.parse(fs.existsSync(path.join(__dirname, 'data4.json')) ? fs.readFileSync(path.join(__dirname, 'data4.json')) : '{}'))[v];
+  const data = Object.assign({}, JSON.parse(fs.readFileSync(path.join(__dirname, 'data.json'))), JSON.parse(fs.existsSync(path.join(__dirname, 'data2.json')) ? fs.readFileSync(path.join(__dirname, 'data2.json')) : '{}'), JSON.parse(fs.existsSync(path.join(__dirname, 'data3.json')) ? fs.readFileSync(path.join(__dirname, 'data3.json')) : '{}'), JSON.parse(fs.existsSync(path.join(__dirname, 'data4.json')) ? fs.readFileSync(path.join(__dirname, 'data4.json')) : '{}'), JSON.parse(fs.existsSync(path.join(__dirname, 'data5.json')) ? fs.readFileSync(path.join(__dirname, 'data5.json')) : '{}'))[v];
   const FPS = 30;
   const browser = await chromium.launch({ args: ['--allow-file-access-from-files'] });
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
