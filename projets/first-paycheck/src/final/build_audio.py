@@ -39,7 +39,9 @@ from kokoro_onnx import Kokoro
 K = Kokoro(str(KDIR / "kokoro-v1.0.onnx"), str(KDIR / "voices-v1.0.bin"))
 dia = np.zeros(N, np.float32)
 lines_out = []
+prev_end = 0.0
 for ln in TL["lines"]:
+    if "t" not in ln: ln["t"] = round(prev_end + ln.get("gap", 0.35), 3)   # chain lines: no dead air
     cfg = TL["voices"][ln["who"]]
     a, sr = K.create(ln["text"], voice=cfg["voice"], speed=cfg["speed"], lang="en-us")
     assert sr == SR, sr
@@ -61,6 +63,7 @@ for ln in TL["lines"]:
     m = max(e) or 1
     lines_out.append({**ln, "dur": round(len(a) / SR, 3), "end": round(ln["t"] + len(a) / SR, 3),
                       "env": [round(min(1, x / m * 1.4), 3) for x in e]})
+    prev_end = ln["t"] + len(a) / SR
     print(f"{ln['id']} {ln['who']:7s} {ln['t']:5.2f}-{ln['t'] + len(a) / SR:5.2f}  {ln['text']}")
 for a_, b_ in zip(lines_out, lines_out[1:]):
     if a_["end"] > b_["t"] - 0.12: print("WARN overlap", a_["id"], a_["end"], "->", b_["id"], b_["t"])
@@ -116,6 +119,25 @@ if "music" in TL:
             p = piano(nt(k), 3.4, db(-30 if j == 0 else -33)); i = int((t0 + j * 0.3) * SR)
             bed[i:i + len(p)] += p[: max(0, N - i)]
         t0 += 2.4; ci += 1
+
+# underscore: warm sustained pad (original), low under the dialogue
+if "pad" in TL:
+    p0, p1 = TL["pad"]["start"], TL["pad"]["end"]; lvl = db(TL["pad"].get("db", -36))
+    nt = lambda k: 440.0 * 2 ** (k / 12)
+    prog = [[-28, -16, -12, -9], [-24, -12, -9, -5], [-31, -19, -15, -12], [-35, -23, -19, -14]]  # F, Am, Dm, Bb
+    seg = 4.0; t0 = p0; ci = 0
+    while t0 < p1:
+        n = int((seg + 1.5) * SR); t = np.arange(n) / SR
+        x = sum(np.sin(2 * np.pi * nt(k) * t + j) * (1.0 if j else 1.3) for j, k in enumerate(prog[ci % 4]))
+        x += 0.25 * sum(np.sin(2 * np.pi * 2 * nt(k) * t * 1.002) for k in prog[ci % 4][1:])
+        env = np.minimum(1, t / 1.2) * np.minimum(1, (seg + 1.5 - t) / 1.5)
+        x = fft_filter((x * env).astype(np.float32), 60, 1800)
+        x *= lvl / (np.sqrt(np.mean(x ** 2)) + 1e-9)
+        # swell toward the end of the scene
+        sw = 1 + 0.8 * np.clip((t0 - p0) / max(1, p1 - p0), 0, 1)
+        i = int(t0 * SR); bed[i:i + n] += (x * sw)[: max(0, N - i)]
+        t0 += seg; ci += 1
+    fi = int(p0 * SR); fl = int(2.5 * SR); bed[fi:fi + fl] *= 1  # pad has its own 1.2 s attack
 
 # duck bed 5 dB under dialogue (smooth)
 act = np.zeros(N, np.float32)
