@@ -1,0 +1,233 @@
+{
+ "fps": 24,
+ "duration": 57.8,
+ "shots": [
+  {
+   "id": 1,
+   "name": "mom_register",
+   "start": 0.0,
+   "end": 7.2
+  },
+  {
+   "id": 2,
+   "name": "marcus_aisle",
+   "start": 7.2,
+   "end": 13.6
+  },
+  {
+   "id": 3,
+   "name": "counter_insert",
+   "start": 13.6,
+   "end": 20.4
+  },
+  {
+   "id": 4,
+   "name": "two_shot",
+   "start": 20.4,
+   "end": 30.4
+  },
+  {
+   "id": 5,
+   "name": "phone_insert",
+   "start": 30.4,
+   "end": 32.8
+  },
+  {
+   "id": 6,
+   "name": "mom_cu",
+   "start": 32.8,
+   "end": 37.4
+  },
+  {
+   "id": 7,
+   "name": "marcus_cu",
+   "start": 37.4,
+   "end": 45.8
+  },
+  {
+   "id": 8,
+   "name": "mom_final",
+   "start": 45.8,
+   "end": 55.4
+  },
+  {
+   "id": 9,
+   "name": "title",
+   "start": 55.4,
+   "end": 57.8
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "mom",
+   "t": 0.4,
+   "text": "Can you take the chicken off?"
+  },
+  {
+   "id": "l02",
+   "who": "ruth",
+   "t": 2.7,
+   "text": "Sure, hon."
+  },
+  {
+   "id": "l03",
+   "who": "mom",
+   "t": 4.0,
+   "text": "And the detergent. I'll get it next time."
+  },
+  {
+   "id": "l04",
+   "who": "ruth",
+   "t": 9.7,
+   "text": "Okay. That's fifty-two eighteen.",
+   "offscreen": true
+  },
+  {
+   "id": "l05",
+   "who": "mom",
+   "t": 14.6,
+   "text": "Forty... fifty... fifty-two.",
+   "soft": true
+  },
+  {
+   "id": "l06",
+   "who": "marcus",
+   "t": 20.9,
+   "text": "Mom."
+  },
+  {
+   "id": "l07",
+   "who": "mom",
+   "t": 21.6,
+   "text": "Hey. You're off already?"
+  },
+  {
+   "id": "l08",
+   "who": "marcus",
+   "t": 23.9,
+   "text": "Ring 'em back up, Miss Ruth. I got it."
+  },
+  {
+   "id": "l09",
+   "who": "mom",
+   "t": 27.4,
+   "text": "No. Baby, that's your money."
+  },
+  {
+   "id": "l10",
+   "who": "mom",
+   "t": 33.5,
+   "text": "You've been saving for those."
+  },
+  {
+   "id": "l11",
+   "who": "marcus",
+   "t": 41.1,
+   "text": "I can wait till next Friday."
+  }
+ ],
+ "sfx_captions": [
+  {
+   "t": 3.3,
+   "end": 4.1,
+   "text": "[register beeps]"
+  },
+  {
+   "t": 7.5,
+   "end": 8.9,
+   "text": "[phone buzzes]"
+  },
+  {
+   "t": 16.6,
+   "end": 17.8,
+   "text": "[coins clink]"
+  },
+  {
+   "t": 43.5,
+   "end": 45.0,
+   "text": "[card reader chimes]"
+  },
+  {
+   "t": 46.7,
+   "end": 48.4,
+   "text": "[paper bag rustles]"
+  },
+  {
+   "t": 49.4,
+   "end": 51.2,
+   "text": "[receipt prints]"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "scan",
+   "t": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "kind": "void",
+   "t": [
+    3.35
+   ]
+  },
+  {
+   "kind": "buzz",
+   "t": [
+    7.6
+   ]
+  },
+  {
+   "kind": "scan_far",
+   "t": [
+    8.6,
+    9.2
+   ]
+  },
+  {
+   "kind": "slide",
+   "t": [
+    13.9,
+    15.0
+   ]
+  },
+  {
+   "kind": "coins",
+   "t": [
+    16.6
+   ]
+  },
+  {
+   "kind": "lock",
+   "t": [
+    40.2
+   ]
+  },
+  {
+   "kind": "tap",
+   "t": [
+    43.5
+   ]
+  },
+  {
+   "kind": "rustle",
+   "t": [
+    46.7
+   ]
+  },
+  {
+   "kind": "printer",
+   "t": [
+    49.4
+   ]
+  },
+  {
+   "kind": "tear",
+   "t": [
+    51.4
+   ]
+  }
+ ]
+}
