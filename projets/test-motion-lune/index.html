@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>42 plis</title>
+<style>html,body{margin:0;background:#000}canvas{display:block;width:100%;max-width:540px}</style></head>
+<body><canvas id="c"></canvas>
+<script>window.CUES = window.CUES || null;</script>
+<script src="scene.js"></script>
+<script>
+// Aperçu navigateur : ouvre index.html?play (cues.json doit être injecté par render.js, sinon valeurs par défaut)
+if (!window.CUES) window.CUES = {"fps":30,"total":25,"vo":[0.55,3.05,5.25,7.75,10.5,12.75,14.6,17.3],"impacts":{"chute_feuille":0.3,"raccord_colonne":10.2,"contact_lune":16.8},"folds":[5.8,6.3,6.8,7.3],"pop_fin":20.5};
+if (location.search.includes('play')) { ENG.setup(); const t0 = performance.now(); (function loop(){ const f = Math.floor((performance.now()-t0)/1000*CUES.fps) % Math.ceil(CUES.total*CUES.fps); ENG.renderFrame(f); requestAnimationFrame(loop); })(); }
+</script></body></html>
