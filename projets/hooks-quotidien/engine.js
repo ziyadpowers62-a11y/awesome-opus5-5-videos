@@ -207,12 +207,13 @@ let TL = null;
 function buildTimeline(spec) {
   // spec: {scenes:[fn], durs:[voice durations], words:[[...]] per line, pad}
   let t = 0; const sc = [];
-  spec.durs.forEach((d, i) => { const dur = d + (spec.pads?.[i] ?? .3); sc.push({ start: t, dur, fn: spec.scenes[i], i }); t += dur; });
+  const lead = spec.lead || 0;
+  spec.durs.forEach((d, i) => { const dur = d + (spec.pads?.[i] ?? .3) + (i === 0 ? lead : 0); sc.push({ start: t, dur, fn: spec.scenes[i], i }); t += dur; });
   const tail = spec.tail ?? 1.2; sc[sc.length - 1].dur += tail; t += tail;
   const words = [];
-  spec.words.forEach((ws, i) => ws.forEach(w => words.push([w[0], w[1] + sc[i].start + spec.voOffset, w[2] + sc[i].start + spec.voOffset, i])));
+  spec.words.forEach((ws, i) => ws.forEach(w => words.push([w[0], w[1] + sc[i].start + spec.voOffset + (i === 0 ? lead : 0), w[2] + sc[i].start + spec.voOffset + (i === 0 ? lead : 0), i])));
   TL = { scenes: sc, total: t, words, voOffset: spec.voOffset };
-  return { total: t, starts: sc.map(s => s.start) };
+  return { total: t, starts: sc.map(s => s.start), lead };
 }
 function renderFrame(f, fps) {
   const t = f / fps;
