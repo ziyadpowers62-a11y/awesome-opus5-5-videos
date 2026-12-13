@@ -4,7 +4,7 @@ const { spawn } = require('child_process');
 const fs = require('fs'), path = require('path');
 (async () => {
   const [v, out, a, b, step] = process.argv.slice(2);
-  const data = Object.assign({}, JSON.parse(fs.readFileSync(path.join(__dirname, 'data.json'))), JSON.parse(fs.existsSync(path.join(__dirname, 'data2.json')) ? fs.readFileSync(path.join(__dirname, 'data2.json')) : '{}'))[v];
+  const data = Object.assign({}, JSON.parse(fs.readFileSync(path.join(__dirname, 'data.json'))), JSON.parse(fs.existsSync(path.join(__dirname, 'data2.json')) ? fs.readFileSync(path.join(__dirname, 'data2.json')) : '{}'), JSON.parse(fs.existsSync(path.join(__dirname, 'data3.json')) ? fs.readFileSync(path.join(__dirname, 'data3.json')) : '{}'))[v];
   const FPS = 30;
   const browser = await chromium.launch({ args: ['--allow-file-access-from-files'] });
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
@@ -13,8 +13,8 @@ const fs = require('fs'), path = require('path');
   await page.evaluate(() => Promise.all(['800', '700', '500'].map(w => document.fonts.load(w + ' 50px "Inter Display"'))));
   const info = await page.evaluate(({ v, data }) => {
     ENG.setup();
-    const pads = data.durs.map((_, i) => i === 0 ? .15 : .3);
-    return ENG.buildTimeline({ scenes: SCENES[v], durs: data.durs, words: data.words, pads, voOffset: .05, tail: 1.6, lead: (+v.slice(1) >= 4) ? .55 : 0 });
+    const N10 = +v.slice(1) >= 10; const pads = data.durs.map((_, i) => i === 0 ? .15 : (N10 ? .45 : .3));
+    return ENG.buildTimeline({ scenes: SCENES[v], durs: data.durs, words: data.words, pads, voOffset: .05, tail: N10 ? 2.2 : 1.6, lead: N10 ? .12 : ((+v.slice(1) >= 4) ? .55 : 0) });
   }, { v, data });
   fs.writeFileSync(out + '.timeline.json', JSON.stringify(info));
   const total = info.total;
