@@ -24,3 +24,33 @@ Reference technique borrowed (CFL Prod illustrated drama; technique only): open 
 alternate singles with reaction close-ups held longer than the lines, end on a held reaction before the title.
 
 Rebuild: `python3 src/build_audio.py <audioDir>` → `node src/render.js <audioDir> <framesDir>` → ffmpeg (see commit).
+
+---
+
+# Final version (v3, 74 s)
+
+**Video:** `out/first-paycheck_final_9x16.mp4`, 1080×1920, 24 fps, H.264 High 4.1, 1 s GOP, faststart,
+AAC 48 kHz stereo at about -15 LUFS. **Subtitles:** `out/first-paycheck_final_9x16.en.srt` (also burned in).
+**Credits:** see `CREDIT_LOG.md` (48.5 of 200).
+
+## Editable project
+| Path | Contents |
+|---|---|
+| `src/final/timeline.json` | Cut list (10 shots), dialogue, SFX, sound-effect captions, music window, voices |
+| `src/final/build_audio.py` | Kokoro voices, room tone, SFX, piano → `dialogue.wav`, `bed.wav`, `mix.wav`, `lines.json` |
+| `src/final/asr_check.py` | Whisper re-transcribes each line from the mix (intelligibility check) |
+| `src/final/make_patch.py` | Aligns a face variant to its base image and extracts the changed region as an RGBA patch |
+| `src/final/render_final.py` | Composites the frames (camera moves, lip sync, blinks, expressions, captions, title) and encodes |
+| `src/final/phone_ui.html` | The sneaker cart on the phone (shot 7) |
+| `assets/refs`, `assets/shots`, `assets/variants` | Higgsfield images (JPEG q95). `shots/s7ui` = shot 7 with the screen composited |
+| `assets/patch` | Face patches cropped to their bounding box + `offsets.json` |
+| `assets/audio` | Built dialogue and bed stems + `lines.json` (per-frame mouth envelopes) |
+
+Re-render: `python3 src/final/render_final.py src/final/timeline.json assets assets/audio out/first-paycheck_final_9x16.mp4`
+(`--stills DIR` writes the first and last frame of each shot). Rebuild the voices with
+`python3 src/final/build_audio.py <dir> src/final/timeline.json <kokoro-dir>`, which needs `kokoro-v1.0.onnx` + `voices-v1.0.bin`.
+
+## Shots
+1 wide cold open (0–9 s) · 2 Ruth (9–13.4) · 3 Marcus at the end of the aisle, cut mid-line (13.4–21) · 4 hands counting, $52.18 (21–27) ·
+5 two-shot, Marcus arrives (27–36) · 6 Mom close-up, cut mid-line (36–42) · 7 phone insert (42–45) · 8 Mom looks up, "You've been saving for those." (45–51.5) ·
+9 Marcus looks at the cart, then at her, "I can wait till next Friday." (51.5–61.5) · 10 Mom's reaction, Ruth bags the chicken, held, title (61.5–74).

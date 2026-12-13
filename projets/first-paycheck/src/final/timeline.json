@@ -1,0 +1,54 @@
+{
+  "fps": 24,
+  "duration": 74.0,
+  "voices": {
+    "mom":    {"engine": "kokoro", "voice": "af_heart",  "speed": 0.92},
+    "ruth":   {"engine": "kokoro", "voice": "af_kore",   "speed": 0.95},
+    "marcus": {"engine": "kokoro", "voice": "am_fenrir", "speed": 0.98}
+  },
+  "shots": [
+    {"id": 1,  "name": "wide_open",    "start": 0.0,  "end": 9.0,  "note": "cold open, wide three-shot of lane 3, Marcus tiny at aisle end in background"},
+    {"id": 2,  "name": "ruth_mcu",     "start": 9.0,  "end": 13.4, "note": "Ruth single, voids items, glances at Mom"},
+    {"id": 3,  "name": "marcus_aisle", "start": 13.4, "end": 21.0, "note": "cut mid-line to Marcus; he hears the total"},
+    {"id": 4,  "name": "count_insert", "start": 21.0, "end": 27.0, "note": "Mom's hands count bills, display $52.18"},
+    {"id": 5,  "name": "two_shot",     "start": 27.0, "end": 36.0, "note": "Marcus steps in beside Mom"},
+    {"id": 6,  "name": "mom_mcu_a",    "start": 36.0, "end": 42.0, "note": "cut mid-line; her eyes drop to his phone"},
+    {"id": 7,  "name": "phone_insert", "start": 42.0, "end": 45.0, "note": "sneaker bag, $139.99"},
+    {"id": 8,  "name": "mom_mcu_b",    "start": 45.0, "end": 51.5, "note": "'You've been saving for those.' then silence"},
+    {"id": 9,  "name": "marcus_mcu",   "start": 51.5, "end": 61.5, "note": "looks at the cart, long beat, line, taps card"},
+    {"id": 10, "name": "final",        "start": 61.5, "end": 74.0, "note": "Mom's reaction, Ruth bags the chicken behind her, title over held frame"}
+  ],
+  "lines": [
+    {"id": "l01", "who": "mom",    "t": 0.6,  "text": "Can you take the chicken off?"},
+    {"id": "l02", "who": "ruth",   "t": 3.0,  "text": "Sure, honey."},
+    {"id": "l03", "who": "mom",    "t": 5.3,  "text": "And the detergent. I'll get it next week."},
+    {"id": "l04", "who": "ruth",   "t": 11.8, "text": "Okay. That puts you at fifty-two eighteen."},
+    {"id": "l05", "who": "mom",    "t": 21.8, "text": "Forty... fifty... fifty-one... fifty-two.", "soft": true},
+    {"id": "l06", "who": "marcus", "t": 27.8, "text": "Mom."},
+    {"id": "l07", "who": "mom",    "t": 28.9, "text": "Hey. You're off already?"},
+    {"id": "l08", "who": "marcus", "t": 31.2, "text": "Yeah. Miss Ruth, ring those back up. I got it."},
+    {"id": "l09", "who": "mom",    "t": 35.2, "text": "No. Baby, that's your money."},
+    {"id": "l10", "who": "mom",    "t": 45.7, "text": "You've been saving for those."},
+    {"id": "l11", "who": "marcus", "t": 56.2, "text": "I can wait till next Friday."}
+  ],
+  "sfx_captions": [
+    {"t": 3.9,  "end": 4.9,  "text": "[register beeps]"},
+    {"t": 25.0, "end": 26.3, "text": "[coins clink]"},
+    {"t": 59.0, "end": 60.4, "text": "[card reader chimes]"},
+    {"t": 62.4, "end": 64.0, "text": "[paper bag rustles]"},
+    {"t": 66.4, "end": 68.2, "text": "[receipt prints]"}
+  ],
+  "sfx": [
+    {"kind": "scan",     "t": [0.1]},
+    {"kind": "void",     "t": [3.9, 8.0]},
+    {"kind": "slide",    "t": [4.2, 8.3]},
+    {"kind": "scan_far", "t": [15.5, 18.9]},
+    {"kind": "coins",    "t": [25.0]},
+    {"kind": "lock",     "t": [55.2]},
+    {"kind": "tap",      "t": [59.0]},
+    {"kind": "rustle",   "t": [62.4, 64.6]},
+    {"kind": "printer",  "t": [66.4]},
+    {"kind": "tear",     "t": [68.3]}
+  ],
+  "music": {"start": 65.5, "end": 74.0}
+}
