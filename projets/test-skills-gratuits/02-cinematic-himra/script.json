@@ -1,0 +1,56 @@
+{
+ "title": "Himra, d'Abidjan à la Flamme",
+ "takes": [
+  {"take": "T01_open", "lines": [
+   {"id": 1, "text": "23 avril 2026. Paris, La Seine Musicale.",
+    "spoken": "Vingt-trois avril deux mille vingt-six. Paris, la Seine Musicale.",
+    "hero": "la date, puis le repère Paris sur la carte", "typed": "23 AVRIL 2026"},
+   {"id": 2, "text": "Une Flamme récompense, pour la première fois, un artiste africain.",
+    "spoken": "Une Flamme récompense, pour la première fois, un artiste africain.",
+    "hero": "tampon PREMIÈRE FOIS", "typed": "PREMIÈRE FOIS"},
+   {"id": 3, "text": "Pour comprendre, il faut descendre à Abidjan.",
+    "spoken": "Pour comprendre, il faut descendre à Abidjan.",
+    "hero": "la route Paris → Abidjan", "typed": "", "gap_after": 0.6}
+  ]},
+  {"take": "T02_origines", "lines": [
+   {"id": 4, "text": "Abdoul Rahim Bakayoko est né à Abidjan en 1998.",
+    "spoken": "Abdoul Rahim Bakayoko est né à Abidjan en mille neuf cent quatre-vingt-dix-huit.",
+    "hero": "fiche d'identité: nom + 1998", "typed": "ABDOUL RAHIM BAKAYOKO"},
+   {"id": 5, "text": "Dans la rue, on l'appelle Himra.",
+    "spoken": "Dans la rue, on l'appelle Himra.",
+    "hero": "HIMRA en grand", "typed": "HIMRA"},
+   {"id": 6, "text": "Son style: la drill, mélangée au nouchi, l'argot d'Abidjan.",
+    "spoken": "Son style : la drill, mélangée au nouchi, l'argot d'Abidjan.",
+    "hero": "carte DRILL + NOUCHI", "typed": "DRILL + NOUCHI"}
+  ]},
+  {"take": "T03_ascension", "lines": [
+   {"id": 7, "text": "En 2018, il sort son premier projet, Omega.",
+    "spoken": "En deux mille dix-huit, il sort son premier projet, Omega.",
+    "hero": "carte OMEGA 2018", "typed": "OMEGA · 2018"},
+   {"id": 8, "text": "En 2024, l'album Jeune & Riche le fait exploser.",
+    "spoken": "En deux mille vingt-quatre, l'album Jeune et Riche le fait exploser.",
+    "hero": "carte JEUNE & RICHE 2024", "typed": "JEUNE & RICHE · 2024"},
+   {"id": 9, "text": "Son titre Number One, avec Minz, est certifié disque d'or en France.",
+    "spoken": "Son titre Nambeur Wane, avec Minz, est certifié disque d'or en France.",
+    "hero": "tampon DISQUE D'OR", "typed": "NUMBER ONE FT. MINZ"}
+  ]},
+  {"take": "T04_flamme", "lines": [
+   {"id": 10, "text": "Et c'est ce morceau qui remporte la Flamme, à Paris.",
+    "spoken": "Et c'est ce morceau qui remporte la Flamme, à Paris.",
+    "hero": "la route remonte à Paris, la flamme", "typed": "LA FLAMME"},
+   {"id": 11, "text": "D'Abidjan à Paris: un seul chemin, tracé à la drill.",
+    "spoken": "D'Abidjan à Paris : un seul chemin, tracé à la drill.",
+    "hero": "recul: tout le tableau", "typed": "", "gap_after": 0.5},
+   {"id": 12, "text": "Abonne-toi. Ça ne prend que deux secondes, et ça donne de la force.",
+    "spoken": "Abonne-toi. Ça ne prend que deux secondes, et ça donne de la force.",
+    "hero": "bouton S'ABONNER", "typed": "S'ABONNER"}
+  ]}
+ ],
+ "fact_notes": [
+  "Flammes, 4e édition, 23 avril 2026, La Seine Musicale: Himra premier artiste africain récompensé, pour Number One (feat. Minz). Sources: fratmat.info/article/2641568, fr.allafrica.com/stories/202604280601.html",
+  "Vrai nom Abdul Rahim Bakayoko, né à Abidjan le 28 mai 1998 (une source donne 28 ans en 2026, cohérent). Source: soundcharts/qobuz bio + afrique-sur7",
+  "Style drill + nouchi: connectionivoirienne.net 2025/03/17",
+  "Premier projet Omega (2018); album Jeune & Riche (2024): qobuz bio, connectionivoirienne",
+  "Number One certifié or SNEP le 9 février 2026 (source unique, citée dans la presse via recherche)"
+ ]
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "show",
+  "label": "neon"
+ },
+ {
+  "t": 5.0333,
+  "frame": 151,
+  "type": "cut",
+  "label": "map"
+ },
+ {
+  "t": 10.2,
+  "frame": 306,
+  "type": "cut",
+  "label": "city"
+ },
+ {
+  "t": 14.4,
+  "frame": 432,
+  "type": "cut",
+  "label": "vinyl"
+ },
+ {
+  "t": 16.9,
+  "frame": 507,
+  "type": "hit",
+  "label": "drop"
+ },
+ {
+  "t": 18.6,
+  "frame": 558,
+  "type": "cut",
+  "label": "flame"
+ },
+ {
+  "t": 22.7667,
+  "frame": 683,
+  "type": "hit",
+  "label": "flamme"
+ },
+ {
+  "t": 23.6667,
+  "frame": 710,
+  "type": "cut",
+  "label": "subscribe"
+ },
+ {
+  "t": 26.2667,
+  "frame": 788,
+  "type": "press",
+  "label": "click"
+ }
+]

@@ -1,0 +1,8 @@
+{"maps": [{
+  "name": "world",
+  "source": "/tmp/claude-0/s/837435459203/scratchpad/dl/countries.geojson",
+  "object": "countries",
+  "projection": {"type": "equirect", "lon0": 0, "lat0": 27},
+  "frame": [-26, -2, 34, 60],
+  "places": {"Paris": [48.86, 2.35], "Abidjan": [5.36, -4.01]}
+}]}

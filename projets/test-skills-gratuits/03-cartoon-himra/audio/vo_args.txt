@@ -1,0 +1,1 @@
+--vo vo/line01.wav@0.30 --vo vo/line02.wav@5.30 --vo vo/line03.wav@11.05 --vo vo/line04.wav@13.85 --vo vo/line05.wav@16.20 --vo vo/line06.wav@20.40 --vo vo/line07.wav@22.50 --vo vo/line08.wav@26.20 --vo vo/line09.wav@30.60 --vo vo/line10.wav@36.60 --vo vo/line11.wav@44.70 --vo vo/line12.wav@49.60

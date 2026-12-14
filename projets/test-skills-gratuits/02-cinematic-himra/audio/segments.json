@@ -1,0 +1,88 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "T01_open",
+   "caption": "23 avril 2026. Paris, La Seine Musicale.",
+   "vo": "Vingt-trois avril deux mille vingt-six. Paris, la Seine Musicale.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 2,
+   "scene": "T01_open",
+   "caption": "Une Flamme r\u00e9compense, pour la premi\u00e8re fois, un artiste africain.",
+   "vo": "Une Flamme r\u00e9compense, pour la premi\u00e8re fois, un artiste africain.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 3,
+   "scene": "T01_open",
+   "caption": "Pour comprendre, il faut descendre \u00e0 Abidjan.",
+   "vo": "Pour comprendre, il faut descendre \u00e0 Abidjan.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 4,
+   "scene": "T02_origines",
+   "caption": "Abdoul Rahim Bakayoko est n\u00e9 \u00e0 Abidjan en 1998.",
+   "vo": "Abdoul Rahim Bakayoko est n\u00e9 \u00e0 Abidjan en mille neuf cent quatre-vingt-dix-huit.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 5,
+   "scene": "T02_origines",
+   "caption": "Dans la rue, on l'appelle Himra.",
+   "vo": "Dans la rue, on l'appelle Himra.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 6,
+   "scene": "T02_origines",
+   "caption": "Son style: la drill, m\u00e9lang\u00e9e au nouchi, l'argot d'Abidjan.",
+   "vo": "Son style : la drill, m\u00e9lang\u00e9e au nouchi, l'argot d'Abidjan.",
+   "gap_after": 1.0
+  },
+  {
+   "id": 7,
+   "scene": "T03_ascension",
+   "caption": "En 2018, il sort son premier projet, Omega.",
+   "vo": "En deux mille dix-huit, il sort son premier projet, Omega.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 8,
+   "scene": "T03_ascension",
+   "caption": "En 2024, l'album Jeune & Riche le fait exploser.",
+   "vo": "En deux mille vingt-quatre, l'album Jeune et Riche le fait exploser.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 9,
+   "scene": "T03_ascension",
+   "caption": "Son titre Number One, avec Minz, est certifi\u00e9 disque d'or en France.",
+   "vo": "Son titre Nambeur Wane, avec Minz, est certifi\u00e9 disque d'or en France.",
+   "gap_after": 1.0
+  },
+  {
+   "id": 10,
+   "scene": "T04_flamme",
+   "caption": "Et c'est ce morceau qui remporte la Flamme, \u00e0 Paris.",
+   "vo": "Et c'est ce morceau qui remporte la Flamme, \u00e0 Paris.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 11,
+   "scene": "T04_flamme",
+   "caption": "D'Abidjan \u00e0 Paris: un seul chemin, trac\u00e9 \u00e0 la drill.",
+   "vo": "D'Abidjan \u00e0 Paris : un seul chemin, trac\u00e9 \u00e0 la drill.",
+   "gap_after": 0.5
+  },
+  {
+   "id": 12,
+   "scene": "T04_flamme",
+   "caption": "Abonne-toi. \u00c7a ne prend que deux secondes, et \u00e7a donne de la force.",
+   "vo": "Abonne-toi. \u00c7a ne prend que deux secondes, et \u00e7a donne de la force.",
+   "gap_after": 1.0
+  }
+ ]
+}

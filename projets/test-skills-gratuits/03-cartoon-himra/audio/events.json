@@ -1,0 +1,192 @@
+[
+{
+"t": 3.2,
+"sfx": "sfx/riser.wav",
+"gain": -9
+},
+{
+"t": 5.0,
+"sfx": "sfx/impact.wav",
+"gain": -5
+},
+{
+"t": 5.05,
+"sfx": "sfx/whoosh.wav",
+"gain": -14
+},
+{
+"t": 12.673,
+"sfx": "sfx/stomp.wav",
+"gain": -4
+},
+{
+"t": 12.993,
+"sfx": "sfx/stomp.wav",
+"gain": -4
+},
+{
+"t": 13.313,
+"sfx": "sfx/stomp.wav",
+"gain": -4
+},
+{
+"t": 13.8,
+"sfx": "sfx/whoosh_dn.wav",
+"gain": -14
+},
+{
+"t": 22.45,
+"sfx": "sfx/whoosh_dn.wav",
+"gain": -14
+},
+{
+"t": 30.4,
+"sfx": "sfx/whoosh_dn.wav",
+"gain": -14
+},
+{
+"t": 36.4,
+"sfx": "sfx/whoosh_dn.wav",
+"gain": -14
+},
+{
+"t": 44.5,
+"sfx": "sfx/whoosh_dn.wav",
+"gain": -14
+},
+{
+"t": 14.865,
+"sfx": "sfx/scratch.wav",
+"gain": -12
+},
+{
+"t": 16.635,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 17.635,
+"sfx": "sfx/pop.wav",
+"gain": -13
+},
+{
+"t": 17.255,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 18.255,
+"sfx": "sfx/pop.wav",
+"gain": -13
+},
+{
+"t": 17.875,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 18.875,
+"sfx": "sfx/pop.wav",
+"gain": -13
+},
+{
+"t": 18.495,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 19.495,
+"sfx": "sfx/pop.wav",
+"gain": -13
+},
+{
+"t": 19.115,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 20.115,
+"sfx": "sfx/pop.wav",
+"gain": -13
+},
+{
+"t": 21.536,
+"sfx": "sfx/click.wav",
+"gain": -4
+},
+{
+"t": 21.656,
+"sfx": "sfx/click.wav",
+"gain": -8
+},
+{
+"t": 23.928,
+"sfx": "sfx/whoosh.wav",
+"gain": -10
+},
+{
+"t": 25.169,
+"sfx": "sfx/whoosh.wav",
+"gain": -10
+},
+{
+"t": 29.202,
+"sfx": "sfx/crow.wav",
+"gain": -4
+},
+{
+"t": 32.118,
+"sfx": "sfx/pop.wav",
+"gain": -8
+},
+{
+"t": 33.912,
+"sfx": "sfx/impact.wav",
+"gain": -12
+},
+{
+"t": 35.154,
+"sfx": "sfx/whoosh.wav",
+"gain": -14
+},
+{
+"t": 39.563,
+"sfx": "sfx/riser.wav",
+"gain": -8
+},
+{
+"t": 41.363,
+"sfx": "sfx/impact.wav",
+"gain": -4
+},
+{
+"t": 41.413,
+"sfx": "sfx/crackle.wav",
+"gain": -12
+},
+{
+"t": 42.215,
+"sfx": "sfx/ding.wav",
+"gain": -10
+},
+{
+"t": 46.826,
+"sfx": "sfx/crow.wav",
+"gain": -8
+},
+{
+"t": 49.55,
+"sfx": "sfx/pop.wav",
+"gain": -8
+},
+{
+"t": 51.445,
+"sfx": "sfx/click.wav",
+"gain": -3
+},
+{
+"t": 51.795,
+"sfx": "sfx/ding.wav",
+"gain": -7
+}
+]

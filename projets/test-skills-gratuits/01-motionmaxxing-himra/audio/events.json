@@ -1,0 +1,167 @@
+[
+{
+"t": 0.25,
+"sfx": "sfx/buzz.wav",
+"gain": -10
+},
+{
+"t": 0.45,
+"sfx": "sfx/buzz.wav",
+"gain": -14
+},
+{
+"t": 0.62,
+"sfx": "sfx/buzz.wav",
+"gain": -12
+},
+{
+"t": 1.55,
+"sfx": "sfx/pop.wav",
+"gain": -12
+},
+{
+"t": 4.35,
+"sfx": "sfx/riser.wav",
+"gain": -10
+},
+{
+"t": 5.07,
+"sfx": "sfx/impact.wav",
+"gain": -6
+},
+{
+"t": 5.6,
+"sfx": "sfx/whoosh.wav",
+"gain": -14
+},
+{
+"t": 7.2,
+"sfx": "sfx/whoosh_dn.wav",
+"gain": -16
+},
+{
+"t": 8.3,
+"sfx": "sfx/impact.wav",
+"gain": -8
+},
+{
+"t": 9.6,
+"sfx": "sfx/riser.wav",
+"gain": -14
+},
+{
+"t": 10.2,
+"sfx": "sfx/whoosh.wav",
+"gain": -10
+},
+{
+"t": 10.85,
+"sfx": "sfx/impact.wav",
+"gain": -9
+},
+{
+"t": 12.35,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 12.78,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 13.2,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 13.62,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 14.0,
+"sfx": "sfx/pop.wav",
+"gain": -10
+},
+{
+"t": 14.05,
+"sfx": "sfx/whoosh_dn.wav",
+"gain": -12
+},
+{
+"t": 14.4,
+"sfx": "sfx/scratch.wav",
+"gain": -12
+},
+{
+"t": 14.75,
+"sfx": "sfx/pop.wav",
+"gain": -8
+},
+{
+"t": 15.2,
+"sfx": "sfx/riser.wav",
+"gain": -8
+},
+{
+"t": 16.9,
+"sfx": "sfx/impact.wav",
+"gain": -4
+},
+{
+"t": 18.3,
+"sfx": "sfx/tape.wav",
+"gain": -10
+},
+{
+"t": 18.59,
+"sfx": "sfx/whoosh.wav",
+"gain": -10
+},
+{
+"t": 19.2,
+"sfx": "sfx/crackle.wav",
+"gain": -12
+},
+{
+"t": 19.25,
+"sfx": "sfx/impact.wav",
+"gain": -10
+},
+{
+"t": 21.2,
+"sfx": "sfx/crackle.wav",
+"gain": -14
+},
+{
+"t": 22.75,
+"sfx": "sfx/impact.wav",
+"gain": -5
+},
+{
+"t": 23.66,
+"sfx": "sfx/whoosh_dn.wav",
+"gain": -12
+},
+{
+"t": 24.0,
+"sfx": "sfx/pop.wav",
+"gain": -8
+},
+{
+"t": 24.8,
+"sfx": "sfx/whoosh.wav",
+"gain": -16
+},
+{
+"t": 26.25,
+"sfx": "sfx/click.wav",
+"gain": -4
+},
+{
+"t": 26.6,
+"sfx": "sfx/ding.wav",
+"gain": -6
+}
+]
