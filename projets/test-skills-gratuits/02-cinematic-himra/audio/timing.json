@@ -1,7 +1,7 @@
 {
-  "total_duration": 50.889,
-  "lead_in": 0.4,
-  "tail_out": 1.6,
+  "total_duration": 51.491,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
   "tempo": 1.0,
   "segments": [
     {
@@ -9,108 +9,108 @@
       "scene": "T01_open",
       "caption": "23 avril 2026. Paris, La Seine Musicale.",
       "vo": "Vingt-trois avril deux mille vingt-six. Paris, la Seine Musicale.",
-      "start": 0.4,
-      "end": 4.978,
-      "duration": 4.578
+      "start": 0.9,
+      "end": 4.548,
+      "duration": 3.648
     },
     {
       "id": 2,
       "scene": "T01_open",
       "caption": "Une Flamme r\u00e9compense, pour la premi\u00e8re fois, un artiste africain.",
       "vo": "Une Flamme r\u00e9compense, pour la premi\u00e8re fois, un artiste africain.",
-      "start": 5.428,
-      "end": 9.18,
-      "duration": 3.752
+      "start": 4.998,
+      "end": 8.789,
+      "duration": 3.791
     },
     {
       "id": 3,
       "scene": "T01_open",
       "caption": "Pour comprendre, il faut descendre \u00e0 Abidjan.",
       "vo": "Pour comprendre, il faut descendre \u00e0 Abidjan.",
-      "start": 9.63,
-      "end": 12.203,
-      "duration": 2.573
+      "start": 9.239,
+      "end": 11.807,
+      "duration": 2.568
     },
     {
       "id": 4,
       "scene": "T02_origines",
       "caption": "Abdoul Rahim Bakayoko est n\u00e9 \u00e0 Abidjan en 1998.",
       "vo": "Abdoul Rahim Bakayoko est n\u00e9 \u00e0 Abidjan en mille neuf cent quatre-vingt-dix-huit.",
-      "start": 12.803,
-      "end": 16.464,
-      "duration": 3.661
+      "start": 12.407,
+      "end": 17.072,
+      "duration": 4.665
     },
     {
       "id": 5,
       "scene": "T02_origines",
       "caption": "Dans la rue, on l'appelle Himra.",
       "vo": "Dans la rue, on l'appelle Himra.",
-      "start": 16.914,
-      "end": 18.48,
-      "duration": 1.567
+      "start": 17.522,
+      "end": 18.898,
+      "duration": 1.375
     },
     {
       "id": 6,
       "scene": "T02_origines",
       "caption": "Son style: la drill, m\u00e9lang\u00e9e au nouchi, l'argot d'Abidjan.",
       "vo": "Son style : la drill, m\u00e9lang\u00e9e au nouchi, l'argot d'Abidjan.",
-      "start": 18.93,
-      "end": 22.95,
-      "duration": 4.02
+      "start": 19.348,
+      "end": 22.911,
+      "duration": 3.563
     },
     {
       "id": 7,
       "scene": "T03_ascension",
       "caption": "En 2018, il sort son premier projet, Omega.",
       "vo": "En deux mille dix-huit, il sort son premier projet, Omega.",
-      "start": 23.95,
-      "end": 27.648,
-      "duration": 3.698
+      "start": 23.911,
+      "end": 27.701,
+      "duration": 3.79
     },
     {
       "id": 8,
       "scene": "T03_ascension",
       "caption": "En 2024, l'album Jeune & Riche le fait exploser.",
       "vo": "En deux mille vingt-quatre, l'album Jeune et Riche le fait exploser.",
-      "start": 28.098,
-      "end": 31.934,
-      "duration": 3.837
+      "start": 28.151,
+      "end": 32.196,
+      "duration": 4.045
     },
     {
       "id": 9,
       "scene": "T03_ascension",
       "caption": "Son titre Number One, avec Minz, est certifi\u00e9 disque d'or en France.",
       "vo": "Son titre Nambeur Wane, avec Minz, est certifi\u00e9 disque d'or en France.",
-      "start": 32.384,
-      "end": 36.948,
-      "duration": 4.563
+      "start": 32.646,
+      "end": 37.18,
+      "duration": 4.534
     },
     {
       "id": 10,
       "scene": "T04_flamme",
       "caption": "Et c'est ce morceau qui remporte la Flamme, \u00e0 Paris.",
       "vo": "Et c'est ce morceau qui remporte la Flamme, \u00e0 Paris.",
-      "start": 37.948,
-      "end": 40.559,
-      "duration": 2.612
+      "start": 38.18,
+      "end": 40.717,
+      "duration": 2.537
     },
     {
       "id": 11,
       "scene": "T04_flamme",
       "caption": "D'Abidjan \u00e0 Paris: un seul chemin, trac\u00e9 \u00e0 la drill.",
       "vo": "D'Abidjan \u00e0 Paris : un seul chemin, trac\u00e9 \u00e0 la drill.",
-      "start": 41.009,
-      "end": 44.081,
-      "duration": 3.072
+      "start": 41.167,
+      "end": 44.347,
+      "duration": 3.181
     },
     {
       "id": 12,
       "scene": "T04_flamme",
       "caption": "Abonne-toi. \u00c7a ne prend que deux secondes, et \u00e7a donne de la force.",
       "vo": "Abonne-toi. \u00c7a ne prend que deux secondes, et \u00e7a donne de la force.",
-      "start": 44.581,
-      "end": 49.289,
-      "duration": 4.707
+      "start": 44.847,
+      "end": 48.491,
+      "duration": 3.643
     }
   ]
 }

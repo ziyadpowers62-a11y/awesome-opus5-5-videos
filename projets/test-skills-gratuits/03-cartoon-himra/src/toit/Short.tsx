@@ -38,7 +38,7 @@ const Inner: React.FC = () => {
   return (
     <>
       <primitive object={world.root} dispose={null} />
-      <EffectComposer multisampling={4}>
+      <EffectComposer multisampling={(getInputProps() as { post?: { msaa?: number } }).post?.msaa ?? 4}>
         <primitive object={fx.ink} dispose={null} />
         <primitive object={fx.bloom} dispose={null} />
         <primitive object={fx.tone} dispose={null} />
